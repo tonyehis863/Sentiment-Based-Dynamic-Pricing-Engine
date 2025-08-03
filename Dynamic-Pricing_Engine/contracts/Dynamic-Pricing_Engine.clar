@@ -88,7 +88,6 @@
       { active: false })
     (ok true)))
 ;; Sentiment Update Functions
-
 (define-public (update-sentiment (product-id uint) (score int) (confidence uint))
   (begin
     ;; Verify oracle authorization
@@ -115,9 +114,7 @@
     
     ;; Trigger price update
     (update-price-internal product-id)))
-
 ;; Price Calculation Functions
-
 (define-private (calculate-price-adjustment (sentiment-score int) (confidence uint))
   ;; Calculate adjustment percentage based on sentiment and confidence
   ;; Formula: (sentiment * confidence) / 10000 to get percentage
