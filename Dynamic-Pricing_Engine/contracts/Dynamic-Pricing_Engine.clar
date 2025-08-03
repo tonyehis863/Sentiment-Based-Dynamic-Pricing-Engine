@@ -71,7 +71,6 @@
           (merge product { active: false }))
         (ok true))
       ERR_INVALID_PRODUCT)))
-
 ;; Oracle Management Functions
 
 (define-public (authorize-oracle (oracle principal))
