@@ -72,7 +72,6 @@
         (ok true))
       ERR_INVALID_PRODUCT)))
 ;; Oracle Management Functions
-
 (define-public (authorize-oracle (oracle principal))
   (begin
     (asserts! (is-eq tx-sender CONTRACT_OWNER) ERR_UNAUTHORIZED)
@@ -88,7 +87,6 @@
       { oracle: oracle }
       { active: false })
     (ok true)))
-
 ;; Sentiment Update Functions
 
 (define-public (update-sentiment (product-id uint) (score int) (confidence uint))
