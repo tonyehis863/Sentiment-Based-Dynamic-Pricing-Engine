@@ -168,9 +168,7 @@
       (get active (map-get? authorized-oracles { oracle: tx-sender }))) 
       ERR_UNAUTHORIZED)
     (update-price-internal product-id)))
-
 ;; Query Functions
-
 (define-read-only (get-product-info (product-id uint))
   (map-get? products { product-id: product-id }))
 
