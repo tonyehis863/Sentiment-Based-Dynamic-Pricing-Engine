@@ -214,9 +214,7 @@
     max-adjustment: (var-get max-price-adjustment),
     min-price-floor: (var-get min-price-floor)
   })
-
 ;; Administrative Functions
-
 (define-public (update-max-adjustment (new-max uint))
   (begin
     (asserts! (is-eq tx-sender CONTRACT_OWNER) ERR_UNAUTHORIZED)
